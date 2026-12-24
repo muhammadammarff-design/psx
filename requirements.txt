@@ -1,0 +1,11 @@
+fastapi==0.156.1
+uvicorn==0.54.0
+python-multipart==0.0.32
+openpyxl==3.1.5
+pypdf==7.3.0
+pytest==9.1.1
+httpx==0.28.1
+
+libsql==0.1.11
+
+psycopg[binary]==3.2.12
